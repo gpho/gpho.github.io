@@ -65,7 +65,7 @@ window.FLASHCARDS = [
     "hanzi": "半个",
     "pinyin": "bàn ge",
     "english": "Half of one",
-    "concept": "Half an apple beside a whole apple",
+    "concept": "Half a watermelon beside a whole watermelon",
     "image": "images/bange.png",
     "status": "active"
   },
