@@ -1,0 +1,1 @@
+LXGW WenKai GB Regular v1.530 by LXGW (霞鹜), derived from Klee One by Fontworks (now Monotype KK). Copyright notices and SIL Open Font License 1.1: see OFL.txt. Source: https://github.com/lxgw/LxgwWenkaiGB . This WOFF is a format conversion of the full upstream TTF; glyphs are not subsetted. Upstream notes it may not meet strict textbook standards.
