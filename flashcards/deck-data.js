@@ -185,7 +185,7 @@ window.FLASHCARDS = [
     "hanzi": "自己",
     "pinyin": "zìjǐ",
     "english": "By oneself",
-    "concept": "Child putting on shoes independently",
+    "concept": "Child pointing to self",
     "image": "images/ziji.png",
     "status": "active"
   },
